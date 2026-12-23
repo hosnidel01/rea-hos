@@ -1,3 +1,4 @@
+
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "rea",
@@ -10,11 +11,8 @@
     {
       "name": "rea",
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "source": {
-        "source": "npm",
-        "package": "rea-agents",
-        "version": "7.1.0"
-      },
+      "source": "./",
+      "version": "7.1.0",
       "category": "development"
     }
   ]
